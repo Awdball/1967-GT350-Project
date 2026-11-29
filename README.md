@@ -27,7 +27,7 @@ Build documentation, parts cross-referencing, and compatibility tracking for a *
 - **Headers:** **FPA (Stan — Ford Powertrain Applications)** custom ceramic-coated headers built specifically for `363` + `AFR 195` + manual transmission + `UNI-8010830-01` Unisteer rack + `IDI-1120643051` IDIDIT column.
 
 ### 3. Drivetrain (Transmission Planned / Rear Axle Acquired)
-- **Transmission (Planned):** **Modern Driveline Tremec TKX** complete auto-to-manual swap kit *(must specify `0 oz` neutral-balance flywheel)*. Currently have a loose 4-speed Toploader (unknown gearset, no bellhousing).
+- **Transmission & Clutch (Major Hardware Acquired):** **MDL/Lakewood `MD-401-9000`** aluminum TKX bellhousing, **MDL `MDL-LBS157-00`** `157-tooth` **`0 oz` zero-balance** billet steel flywheel, **`MD-401-1106A`** block plate, ARP flywheel/pressure-plate bolts (`MD-403-1001A`, `MD-403-2003A`), and **McLeod RST Twin Disc (`26-spline` Ford, `10"` Long / `10.4"` metric)** *(Still needed: bare `26-spline` Ford Tremec TKX, crossmember, clutch actuation, `157-tooth` starter, driveshaft)*. Spare: loose 4-speed Toploader.
 - **Rear Axle Housing & Axles (Acquired):** **Quick Performance 1964–1966 Mustang 9" Package**
   - `'64–'66` width (`2"` narrower than '67) paired with **Mustangs to Fear (MTF) mini-tubs** (moved inward to frame rails) for wider tires / deeper wheel lip
   - Fabricated Big Web housing, `1/4"` heavy-wall 3" tubes (ready for 3-link welding), **Billet Big Ford New Style (Torino) `3/8"` ends**

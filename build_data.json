@@ -268,13 +268,65 @@
       "notes": "Ruled out: EFI-only (no mechanical fuel pump provision)."
     },
     {
-      "id": "trans-mdl-tkx",
+      "id": "trans-mdl-bellhousing",
       "system": "drivetrain_transmission",
-      "status": "shortlisted",
+      "status": "acquired",
+      "brand": "Modern Driveline / Lakewood",
+      "part_number": "MD-401-9000",
+      "description": "Aluminum Bellhousing (Ford 289/302/5.0 to TKX/TKO 500-600/TR3550, 157-tooth)",
+      "notes": "Dial-indicate bellhousing runout on install for TKX warranty."
+    },
+    {
+      "id": "trans-mdl-flywheel",
+      "system": "drivetrain_transmission",
+      "status": "acquired",
       "brand": "Modern Driveline",
-      "part_number": "Tremec TKX Swap Kit",
-      "description": "Complete auto-to-manual TKX 5-speed kit (bellhousing, clutch, TOB, mount)",
-      "notes": "Must specify 0 oz neutral-balance flywheel."
+      "part_number": "MDL-LBS157-00",
+      "description": "Lightened Billet Steel Flywheel (157-tooth, 0 oz zero balance, dual 10\"/10.5\" pattern)",
+      "notes": "Exact 0 oz match for 363 Liberator."
+    },
+    {
+      "id": "trans-mdl-blockplate",
+      "system": "drivetrain_transmission",
+      "status": "acquired",
+      "brand": "Modern Driveline",
+      "part_number": "MD-401-1106A",
+      "description": "Small Block Ford Block Plate (157-tooth)"
+    },
+    {
+      "id": "trans-arp-fwbolts",
+      "system": "drivetrain_transmission",
+      "status": "acquired",
+      "brand": "ARP / Modern Driveline",
+      "part_number": "MD-403-1001A",
+      "description": "ARP High-Performance Flywheel Bolt Kit"
+    },
+    {
+      "id": "trans-arp-ppbolts",
+      "system": "drivetrain_transmission",
+      "status": "acquired",
+      "brand": "ARP / Modern Driveline",
+      "part_number": "MD-403-2003A",
+      "description": "ARP Pressure Plate Bolt Kit (1986-1995 Ford 302/351W metric)",
+      "notes": "Verify head-height clearance vs McLeod RST adapter-ring bolts."
+    },
+    {
+      "id": "trans-mcleod-rst",
+      "system": "drivetrain_transmission",
+      "status": "acquired",
+      "brand": "McLeod",
+      "part_number": "RST Twin Disc (26-Spline Ford, 10\" Long / 10.4\" metric)",
+      "description": "McLeod RST Twin Disc Clutch Kit (26-spline Ford input)",
+      "notes": "Matches MDL-LBS157-00 flywheel and 26-spline Ford TKX."
+    },
+    {
+      "id": "trans-tkx-bare",
+      "system": "drivetrain_transmission",
+      "status": "needed",
+      "brand": "Tremec / Modern Driveline",
+      "part_number": "Bare Tremec TKX (26-Spline Ford)",
+      "description": "Bare Tremec TKX 5-speed (26-spline Ford) + crossmember + clutch actuation + 157-tooth starter + driveshaft",
+      "notes": "Bellhousing, 0 oz flywheel, and clutch already acquired — do NOT buy full swap kit."
     },
     {
       "id": "trans-toploader-4spd",

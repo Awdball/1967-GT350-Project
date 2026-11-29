@@ -20,7 +20,7 @@
 | **High** | **Engine Dressing** | **Moroso `25970` Pan-Mounted Dipstick** | Universal `1/4" NPT` passenger-side sump dipstick for Moroso `#20535`. |
 | **High** | **Fuel / Induction** | **750 CFM 4150 Double Pumper Carb** (`FR-76750HB` / `FR-4779CE` / `FRBR-67213`) + Drop-Base Air Cleaner *(+ optional Carb-Cheater)* | Mechanical secondaries; verify air cleaner clearance under `'67` Shelby hood & `SOT-QRSTB` Monte Carlo bar (esp. w/ `~1/2"` Carb-Cheater spacer). Weld `M18×1.5` O2 bung in exhaust. |
 | **High** | **Fuel Plumbing** | **Aeromotive `13301` Bypass Regulator** + **`-6 AN` Supply & Return Lines** + **Filler (`45°` Fuel-Rated Coupling + Hard Pipe)** | `3–20 PSI` & `20–65 PSI` springs cover 4150 (`6 PSI`), Weber 48 IDF (`3.0 PSI`), and Borla EFI (`43–58 PSI`) w/ built-in MTF tank EFI pump. Filler: `2.25"` SAE `J30R5`/`J30R7`/`J1527` `45°` coupling off Radium `20-1205-V` + bead-rolled hard pipe extension (remaining tank routing TBD). |
-| **Medium** | **Drivetrain** | **Modern Driveline Tremec TKX Swap Kit** + Custom Driveshaft | **MUST specify `0 oz` neutral-balance flywheel**; spec **`1350` rear U-joint** for 9" billet yoke. |
+| **Medium** | **Drivetrain** | **Bare Tremec TKX (`26-spline` Ford)** + **Crossmember/Mount** + **157-Tooth Starter** + **Driveshaft (`1350` Rear U-Joint)** | **Bellhousing (`MD-401-9000`), `0 oz` flywheel (`MDL-LBS157-00`), block plate, ARP bolts, & McLeod RST `26-spline` clutch ALREADY ACQUIRED!** Only need bare `26-spline` Ford TKX, crossmember, clutch actuation, 157-tooth starter, & driveshaft. |
 | **Medium** | **Wheels & Tires** | **Augment Wheel Co. Custom 3-Piece Wheels** (`17"+`, `5×4.5`) + Open-Ended Lug Nuts | Verify w/ SOT 13" front brake template, `'64–'66` narrower 9", MTF mini-tubs, and `1/2"-20 × 3"` studs. |
 
 ---
@@ -86,7 +86,13 @@
 ### Transmission & Clutch
 | Status | Part / Package | Brand | Key Specs & Compatibility Notes |
 | :--- | :--- | :--- | :--- |
-| **Shortlisted / Planned** | `Tremec TKX Auto-to-Manual Swap Kit` | Modern Driveline (MDL) | Complete swap kit (TKX 5-speed, bellhousing, clutch, throwout bearing, crossmember/mount, etc.). **MUST specify 0 oz neutral-balance flywheel** for 363 Liberator. Match slip yoke & driveshaft to 9" pinion yoke. |
+| **Selected / Purchased** | `MD-401-9000` | Modern Driveline / Lakewood | Aluminum Bellhousing (`289/302/5.0` to **TKX** / TKO / TR3550). Fits `157-tooth` flywheel; **dial-indicate bellhousing runout** on install for TKX warranty. |
+| **Selected / Purchased** | `MDL-LBS157-00` | Modern Driveline | Lightened Billet Steel Flywheel, **`157-tooth`**, **`0 oz` zero/neutral balance** (exact match for 363 Liberator), `~19 lbs`, dual `10"` / `10.5"` (`10.4"` metric) pattern. |
+| **Selected / Purchased** | `MD-401-1106A` | Modern Driveline | Small-Block Ford Block Plate (`157-tooth`). |
+| **Selected / Purchased** | `MD-403-1001A` | ARP / Modern Driveline | ARP High-Performance Flywheel Bolt Kit. |
+| **Selected / Purchased** | `MD-403-2003A` | ARP / Modern Driveline | ARP Pressure Plate Bolt Kit (`1986–1995` Ford `302/351W` metric). *(Use McLeod-supplied adapter-ring bolts if required for RST clearance).* |
+| **Selected / Purchased** | `RST Twin Disc Clutch Kit` (`26-Spline`) | McLeod | **`26-spline` Ford** input, `10"` Long / `10.4"` metric pattern — exact match for `MDL-LBS157-00` flywheel & Ford `26-spline` TKX. |
+| **Needed / Planned** | `Bare Tremec TKX 5-Speed` (`26-Spline` Ford) + Crossmember + Clutch Actuation + `157-Tooth` Starter | Tremec / Modern Driveline | **Do NOT buy full swap kit** (bellhousing, `0 oz` flywheel, & clutch already acquired). Match driveshaft to TKX output + `1350` rear U-joint. |
 | **Acquired (Spare / Uninstalled)** | `4-Speed Toploader` | Ford | Unknown gearset, no bellhousing. |
 
 ### Rear Axle Housing & Axles (Acquired)
