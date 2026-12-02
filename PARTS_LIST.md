@@ -20,7 +20,7 @@
 | **High** | **Engine Dressing** | **Moroso `25970` Pan-Mounted Dipstick** | Universal `1/4" NPT` passenger-side sump dipstick for Moroso `#20535`. |
 | **High** | **Fuel / Induction** | **750 CFM 4150 Double Pumper Carb** (`FR-76750HB` / `FR-4779CE` / `FRBR-67213`) + Drop-Base Air Cleaner *(+ optional Carb-Cheater)* | Mechanical secondaries; verify air cleaner clearance under `'67` Shelby hood & `SOT-QRSTB` Monte Carlo bar (esp. w/ `~1/2"` Carb-Cheater spacer). Weld `M18×1.5` O2 bung in exhaust. |
 | **High** | **Fuel Plumbing** | **Aeromotive `13301` Bypass Regulator** + **`-6 AN` Supply & Return Lines** + **Filler (`45°` Fuel-Rated Coupling + Hard Pipe)** | `3–20 PSI` & `20–65 PSI` springs cover 4150 (`6 PSI`), Weber 48 IDF (`3.0 PSI`), and Borla EFI (`43–58 PSI`) w/ built-in MTF tank EFI pump. Filler: `2.25"` SAE `J30R5`/`J30R7`/`J1527` `45°` coupling off Radium `20-1205-V` + bead-rolled hard pipe extension (remaining tank routing TBD). |
-| **Medium** | **Drivetrain** | **Bare Tremec TKX (`26-spline` Ford)** + **Crossmember/Mount** + **157-Tooth Starter** + **Driveshaft (`1350` Rear U-Joint)** | **Bellhousing (`MD-401-9000`), `0 oz` flywheel (`MDL-LBS157-00`), block plate, ARP bolts, & McLeod RST `26-spline` clutch ALREADY ACQUIRED!** Only need bare `26-spline` Ford TKX, crossmember, clutch actuation, 157-tooth starter, & driveshaft. |
+| **Medium** | **Drivetrain** | **Bare Tremec TKX (`26-spline` Ford)** + **MalWood Pedal & Cherry HTOB** + **Crossmember** + **157-Tooth Starter** + **Driveshaft (`1350` Rear U-Joint)** | **Bellhousing (`MD-401-9000`), `0 oz` flywheel (`MDL-LBS157-00`), block plate, ARP bolts, & McLeod RST `26-spline` clutch ALREADY ACQUIRED!** Add **MalWood Under-Dash Hydraulic Pedal** (`3/4"` or `13/16"` bore) + **MalWood Cherry HTOB (Ford TKX)** (`0.100"–0.200"` air gap, DOT 3/4 only). |
 | **Medium** | **Wheels & Tires** | **Augment Wheel Co. Custom 3-Piece Wheels** (`17"+`, `5×4.5`) + Open-Ended Lug Nuts | Verify w/ SOT 13" front brake template, `'64–'66` narrower 9", MTF mini-tubs, and `1/2"-20 × 3"` studs. |
 
 ---
@@ -92,7 +92,9 @@
 | **Selected / Purchased** | `MD-403-1001A` | ARP / Modern Driveline | ARP High-Performance Flywheel Bolt Kit. |
 | **Selected / Purchased** | `MD-403-2003A` | ARP / Modern Driveline | ARP Pressure Plate Bolt Kit (`1986–1995` Ford `302/351W` metric). *(Use McLeod-supplied adapter-ring bolts if required for RST clearance).* |
 | **Selected / Purchased** | `RST Twin Disc Clutch Kit` (`26-Spline`) | McLeod | **`26-spline` Ford** input, `10"` Long / `10.4"` metric pattern — exact match for `MDL-LBS157-00` flywheel & Ford `26-spline` TKX. |
-| **Needed / Planned** | `Bare Tremec TKX 5-Speed` (`26-Spline` Ford) + Crossmember + Clutch Actuation + `157-Tooth` Starter | Tremec / Modern Driveline | **Do NOT buy full swap kit** (bellhousing, `0 oz` flywheel, & clutch already acquired). Match driveshaft to TKX output + `1350` rear U-joint. |
+| **Needed / Planned** | `Bare Tremec TKX 5-Speed` (`26-Spline` Ford) + Crossmember + `157-Tooth` Starter | Tremec / Modern Driveline | **Do NOT buy full swap kit** (bellhousing, `0 oz` flywheel, & clutch already acquired). Match driveshaft to TKX output + `1350` rear U-joint. |
+| **Shortlisted / Needed** | `Under-Dash Hydraulic Clutch Pedal` | MalWood USA | Heavy-duty under-dash hydraulic pedal (`1-3/8"` stroke; confirm `3/4"` vs. `13/16"` bore with MalWood for McLeod RST). **Use DOT 3/DOT 4 fluid only.** |
+| **Shortlisted / Needed** | `"Cherry Bearing" Hydraulic Throwout Bearing (Ford TKX)` | MalWood USA | Low-profile 45mm flat-face angular contact HTOB (`0.800"` travel, anti-spin collar, swivel `-3 AN` lines, shims included). Set **`0.100"–0.200"` air gap**; **DOT 3/DOT 4 fluid only.** *(Alt: Tilton `60-6102`)*. |
 | **Acquired (Spare / Uninstalled)** | `4-Speed Toploader` | Ford | Unknown gearset, no bellhousing. |
 
 ### Rear Axle Housing & Axles (Acquired)

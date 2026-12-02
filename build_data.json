@@ -325,8 +325,26 @@
       "status": "needed",
       "brand": "Tremec / Modern Driveline",
       "part_number": "Bare Tremec TKX (26-Spline Ford)",
-      "description": "Bare Tremec TKX 5-speed (26-spline Ford) + crossmember + clutch actuation + 157-tooth starter + driveshaft",
+      "description": "Bare Tremec TKX 5-speed (26-spline Ford) + crossmember + 157-tooth starter + driveshaft",
       "notes": "Bellhousing, 0 oz flywheel, and clutch already acquired — do NOT buy full swap kit."
+    },
+    {
+      "id": "trans-malwood-pedal",
+      "system": "drivetrain_transmission",
+      "status": "shortlisted",
+      "brand": "MalWood USA",
+      "part_number": "Under-Dash Hydraulic Clutch Pedal",
+      "description": "MalWood USA under-dash hydraulic clutch pedal kit (1967 Mustang)",
+      "notes": "Confirm 3/4\" vs 13/16\" bore with MalWood for McLeod RST + Cherry Bearing. DOT 3 or DOT 4 fluid only."
+    },
+    {
+      "id": "trans-malwood-cherry-htob",
+      "system": "drivetrain_transmission",
+      "status": "shortlisted",
+      "brand": "MalWood USA",
+      "part_number": "Cherry Bearing (Ford TKX)",
+      "description": "MalWood USA Cherry Hydraulic Throwout Bearing Kit for Ford Tremec TKX",
+      "notes": "45mm flat-face bearing, 0.800\" travel, swivel -3AN lines, anti-spin collar, shims. Set 0.100\"-0.200\" air gap; DOT 3/DOT 4 only. Alt: Tilton 60-6102."
     },
     {
       "id": "trans-toploader-4spd",
